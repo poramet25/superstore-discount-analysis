@@ -14,7 +14,7 @@ How do discounts relate to profit in retail sales data?
 - There are no dates or customer IDs, so customer reactions cannot be measured.
 
 ## Use of AI
-I used Claude to help choose the analysis approach, write and simplify code, draft the text, and check the results.
+I used Claude to help write and simplify code, draft the text, and check the results.
 
 ## Files
 - `superstore_discount_analysis.ipynb`: the analysis
