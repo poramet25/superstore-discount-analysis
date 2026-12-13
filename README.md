@@ -18,4 +18,4 @@ How much profit does Superstore lose to discounts?
 3. Open the notebook and choose **Run All**.
 
 ## Data Source
-SampleSuperstore dataset from Kaggle: (paste the link here)
+[SampleSuperstore dataset on Kaggle](https://www.kaggle.com/datasets/ibrahimelsayed182/superstore)
