@@ -2,7 +2,7 @@
 
 How do discounts relate to profit in retail sales data?
 
-**Tools:** Python, pandas, Matplotlib, Jupyter Notebook, Claude (AI assistant)
+**Tools:** Python, pandas, Matplotlib, Jupyter Notebook, Claude Code (AI assistant)
 
 ## Key Findings
 - 18.7% of the 9,977 sales records lost money.
