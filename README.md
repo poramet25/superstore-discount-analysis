@@ -6,7 +6,7 @@ How do discounts relate to profit in retail sales data?
 
 ## Key Findings
 - 18.7% of the 9,977 sales records lost money.
-- Discounts of 30% or more lost money on average, while discounts up to 20% were profitable on average.
+- 96.8% of sales with discounts of 30% or more lost money, compared with none of the sales without a discount.
 - A 20% discount cap could raise profit by an estimated 47–77%, assuming costs and other sales stay the same.
 
 ## Limitations
